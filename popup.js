@@ -152,7 +152,7 @@
   els.engineBadge.addEventListener('click', () => showSettings(true));
   els.homeBtn.addEventListener('click', () => showSettings(false));
   els.coffeeBtn.addEventListener('click', () => {
-    chrome.tabs.create({ url: 'https://ko-fi.com/d4ruerk1' });
+    chrome.tabs.create({ url: 'https://ko-fi.com/d4ruerk' });
     close();
   });
 

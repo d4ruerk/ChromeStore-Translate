@@ -1,6 +1,6 @@
 # Translate – Informativa sulla privacy / Privacy Policy
 
-Ultimo aggiornamento / Last updated: 7 dicembre 2026 · Versione `1.2.0`
+Ultimo aggiornamento / Last updated: 7 dicembre 2026 · Versione `1.2.1`
 
 ---
 
@@ -24,4 +24,4 @@ Ultimo aggiornamento / Last updated: 7 dicembre 2026 · Versione `1.2.0`
 - **Explicit provider routing**: Text you choose to translate is sent over HTTPS directly and **exclusively** to the official API you select (MyMemory, Google Cloud Translation, DeepL API, or Microsoft Azure Translator). No URLs, cookies, or browser identifiers are sent.
 - **Local storage only**: Settings and API keys stay in `chrome.storage.local` (never synced); popup drafts stay in `chrome.storage.session`.
 - **Store policy adherence**: Complies with the Chrome Web Store User Data Policy (Limited Use) and Mozilla Add-on Policies (`data_collection_permissions` declared in `manifest.json`).
-- **Contact**: GitHub Issues on `d4ruerk1/ChromeStore-Translate`.
+- **Contact**: GitHub Issues on `d4ruerk/ChromeStore-Translate`.
